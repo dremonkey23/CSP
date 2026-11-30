@@ -13743,38 +13743,5 @@
         "reject_reason": "strike not OTM"
       }
     ]
-  },
-  "change_summary": {
-    "available": true,
-    "previous_updated_at": "2026-11-27 10:18:14 EST",
-    "changed_visible_rows": 400,
-    "section_changes": {
-      "best_overall": 100,
-      "highest_premium": 100,
-      "best_assignment": 100,
-      "rejects": 100
-    },
-    "accepted_delta": -181,
-    "rejected_delta": 181,
-    "symbols_delta": 0,
-    "new_top_10": [
-      "MARA 5.0P 2027-01-08",
-      "IREN 11.0P 2026-12-18",
-      "IREN 10.5P 2026-12-18",
-      "CLSK 4.0P 2026-12-18",
-      "IREN 11.5P 2026-12-18",
-      "MSTR 65.0P 2026-12-18",
-      "CLSK 4.5P 2026-12-24"
-    ],
-    "dropped_top_10": [
-      "MARA 4.5P 2027-01-08",
-      "IREN 10.5P 2026-12-11",
-      "IREN 11.0P 2027-01-08",
-      "RIOT 14.0P 2026-12-18",
-      "MSTR 70.0P 2026-12-18",
-      "IREN 11.0P 2026-12-31",
-      "CLSK 4.5P 2026-12-18"
-    ],
-    "materially_unchanged": false
   }
 }
