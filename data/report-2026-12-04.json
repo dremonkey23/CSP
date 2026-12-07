@@ -13743,38 +13743,5 @@
         "reject_reason": "bid below minimum"
       }
     ]
-  },
-  "change_summary": {
-    "available": true,
-    "previous_updated_at": "2026-12-04 10:17:45 EST",
-    "changed_visible_rows": 400,
-    "section_changes": {
-      "best_overall": 100,
-      "highest_premium": 100,
-      "best_assignment": 100,
-      "rejects": 100
-    },
-    "accepted_delta": 343,
-    "rejected_delta": -343,
-    "symbols_delta": 0,
-    "new_top_10": [
-      "MSTR 50.0P 2026-12-18",
-      "MSTR 55.0P 2027-01-15",
-      "MARA 4.5P 2026-12-31",
-      "IREN 13.0P 2027-01-15",
-      "CLSK 4.0P 2027-01-15",
-      "COIN 80.0P 2026-12-18",
-      "IBIT 24.0P 2026-12-31"
-    ],
-    "dropped_top_10": [
-      "MSTR 55.0P 2026-12-18",
-      "MSTR 50.0P 2026-12-31",
-      "IREN 11.0P 2027-01-15",
-      "HUT 50.0P 2026-12-31",
-      "HUT 55.0P 2027-01-15",
-      "HUT 49.0P 2026-12-31",
-      "IBIT 25.0P 2026-12-18"
-    ],
-    "materially_unchanged": false
   }
 }
