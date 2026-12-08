@@ -1,9 +1,15 @@
 [
   {
+    "date": "2026-12-08",
+    "file": "/home/hermes/.cache/csp-radar-local-refresh/CSP/reports/2026-12-08.json",
+    "bytes": 22915206,
+    "updated_at": "2026-12-08 10:17:58 EST"
+  },
+  {
     "date": "2026-12-07",
     "file": "/home/hermes/.cache/csp-radar-local-refresh/CSP/reports/2026-12-07.json",
-    "bytes": 19411023,
-    "updated_at": "2026-12-07 10:18:11 EST"
+    "bytes": 19433446,
+    "updated_at": "2026-12-07 14:17:51 EST"
   },
   {
     "date": "2026-12-04",
