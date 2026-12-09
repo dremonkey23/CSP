@@ -13743,32 +13743,5 @@
         "reject_reason": "bid below minimum"
       }
     ]
-  },
-  "change_summary": {
-    "available": true,
-    "previous_updated_at": "2026-12-08 10:17:58 EST",
-    "changed_visible_rows": 400,
-    "section_changes": {
-      "best_overall": 100,
-      "highest_premium": 100,
-      "best_assignment": 100,
-      "rejects": 100
-    },
-    "accepted_delta": 497,
-    "rejected_delta": -497,
-    "symbols_delta": 0,
-    "new_top_10": [
-      "MARA 4.0P 2026-12-31",
-      "MARA 3.5P 2026-12-24",
-      "SMCI 19.0P 2026-12-31",
-      "MSTR 55.0P 2026-12-31"
-    ],
-    "dropped_top_10": [
-      "MSTR 50.0P 2026-12-24",
-      "MARA 4.0P 2027-01-22",
-      "SMCI 18.0P 2027-01-15",
-      "MSTR 50.0P 2027-01-15"
-    ],
-    "materially_unchanged": false
   }
 }
