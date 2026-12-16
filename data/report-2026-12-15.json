@@ -13743,9 +13743,5 @@
         "reject_reason": "strike not OTM"
       }
     ]
-  },
-  "change_summary": {
-    "available": false,
-    "note": "No previous published snapshot available for comparison."
   }
 }
