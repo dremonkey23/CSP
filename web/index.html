@@ -213,7 +213,7 @@
         const tr = document.createElement('tr');
         const scoreClass = r.reject_reason ? 'bad' : (r.total_score >= 75 ? 'good' : (r.total_score >= 60 ? 'warn' : ''));
         tr.innerHTML = `
-          <td><span class="ticker">${r.ticker}</span><br><span class="muted">Stock ${fmtMoney(r.stock_price)}</span></td>
+          <td><span class="ticker">${r.ticker}</span><br><span class="muted">Stock ${fmtMoney(r.stock_price)}</span><br><small class="muted">${r.quote_time ? new Date(r.quote_time).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET':'Quote time unknown'}</small></td>
           <td><span class="pill">${(r.category || 'uncategorized').replace('_', ' ')}</span></td>
           <td><span class="pill">$${r.strike}P</span><br><span class="muted">${r.expiry} · ${r.dte} DTE</span></td>
           <td class="score ${scoreClass}">${Number(r.total_score).toFixed(0)}</td>

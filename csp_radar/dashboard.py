@@ -50,6 +50,7 @@ def summarize_item(row: dict) -> dict:
     c = row.get('candidate') or {}
     return {
         'ticker': c.get('ticker'),
+        'quote_time': c.get('quote_time'),
         'stock_price': money(c.get('stock_price')),
         'expiry': c.get('expiry'),
         'dte': c.get('dte'),
@@ -141,7 +142,7 @@ def build_payload(date_str: str | None = None) -> dict:
 
     return {
         'date': path.stem,
-        'source_file': str(path),
+        'source_file': path.name,
         'updated_at_epoch': path.stat().st_mtime,
         'updated_at': time.strftime('%Y-%m-%d %H:%M:%S %Z', time.localtime(path.stat().st_mtime)),
         'stats': {
@@ -170,7 +171,7 @@ def list_reports() -> list[dict]:
     for path in sorted(REPORTS_DIR.glob('*.json'), reverse=True):
         out.append({
             'date': path.stem,
-            'file': str(path),
+            'file': path.name,
             'bytes': path.stat().st_size,
             'updated_at': time.strftime('%Y-%m-%d %H:%M:%S %Z', time.localtime(path.stat().st_mtime)),
         })

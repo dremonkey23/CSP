@@ -38,7 +38,7 @@ class NasdaqEarningsClient:
         key = day.isoformat()
         if key in self._date_cache:
             return self._date_cache[key]
-        r = self.session.get(self.BASE, params={'date': key}, timeout=20)
+        r = self.session.get(self.BASE, params={'date': key}, timeout=5)
         r.raise_for_status()
         payload = r.json()
         rows = ((payload.get('data') or {}).get('rows')) or []
@@ -75,7 +75,7 @@ class NasdaqEarningsClient:
 
         url = f'https://api.nasdaq.com/api/company/{target}/earnings-surprise'
         try:
-            r = self.session.get(url, timeout=20)
+            r = self.session.get(url, timeout=5)
             r.raise_for_status()
             payload = r.json()
         except Exception:

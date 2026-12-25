@@ -68,7 +68,11 @@ def main():
     earnings_clients.append(NasdaqEarningsClient())
     all_scored=[]
     tickers, ticker_categories = universe_tickers(cfg)
-    for ticker in tickers:
+    from concurrent.futures import ThreadPoolExecutor
+
+    def scan_one(ticker):
+        market_data = AlpacaClient() if provider == 'alpaca' else shared_client
+        batch=[]
         price=market_data.get_quote(ticker)
         previous_close=None
         day_change_pct=None
@@ -84,8 +88,20 @@ def main():
             except Exception:
                 rsi_14=None
         next_earn = None
+        if provider=='alpaca' and ticker_categories.get(ticker)!='index_etf' and ticker!='IBIT':
+            import requests,re
+            try:
+                text=requests.get(f'https://finance.yahoo.com/quote/{ticker}/',headers={'User-Agent':'Mozilla/5.0'},timeout=5).text.replace(chr(92),'')
+                matches=re.findall(r'"earningsDate":\[\{"raw":\d+,"fmt":"(\d{4}-\d{2}-\d{2})"',text)
+                next_earn=min((date.fromisoformat(x) for x in matches if x>=today.isoformat()),default=None)
+            except (ValueError,requests.RequestException):
+                pass
         for earnings in earnings_clients:
-            next_earn = earnings.next_earnings_date(ticker, today)
+            if next_earn or ticker_categories.get(ticker)=='index_etf' or ticker=='IBIT':break
+            if provider=='alpaca' and isinstance(earnings,NasdaqEarningsClient):
+                next_earn=earnings._estimated_next_earnings_date(ticker,today)
+            else:
+                next_earn = earnings.next_earnings_date(ticker, today)
             if next_earn:
                 break
         for exp in market_data.expirations(ticker):
@@ -99,7 +115,26 @@ def main():
                 cand.day_change_pct=day_change_pct
                 cand.earnings_date=next_earn
                 cand.category=ticker_categories.get(ticker)
-                all_scored.append(score_candidate(cand, cfg, today))
+                batch.append(score_candidate(cand, cfg, today))
+        return batch
+    shared_client=market_data
+    with ThreadPoolExecutor(max_workers=5 if provider=='alpaca' else 1) as pool:
+        for batch in pool.map(scan_one,tickers):
+            all_scored.extend(batch)
+    if provider=='alpaca' and len({row.candidate.ticker for row in all_scored}) < .9*len(tickers):
+        raise RuntimeError('Incomplete put scan; retaining previous publication')
+    if provider=='alpaca':
+        from datetime import timedelta
+        last=max((r.candidate.quote_time or '')[:10] for r in all_scored)
+        if not last or not today-timedelta(days=4)<=date.fromisoformat(last)<=today:
+            raise RuntimeError('Stale Alpaca options feed')
+        for row in all_scored:
+            if (row.candidate.quote_time or '')[:10]!=last:
+                row.reject_reason='outdated option quote'
+            elif row.candidate.earnings_date is None and row.candidate.category!='index_etf' and row.candidate.ticker!='IBIT':
+                row.reject_reason='earnings unknown'
+        if not any(not r.reject_reason for r in all_scored):
+            raise RuntimeError('No validated puts; check feed')
     out_dir=Path('reports'); out_dir.mkdir(exist_ok=True)
     md=render_markdown(all_scored, cfg.get('ranking',{}).get('top_n',10))
     (out_dir/f'{today.isoformat()}.md').write_text(md)

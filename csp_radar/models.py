@@ -20,6 +20,7 @@ class OptionCandidate:
     day_change_pct: float | None = None
     earnings_date: date | None = None
     category: str | None = None
+    quote_time: str | None = None
 
 @dataclass
 class ScoredCandidate:

@@ -76,7 +76,8 @@ def score_candidate(c: OptionCandidate, cfg: dict, today: date) -> ScoredCandida
     elif spread_pct > filters.get('max_bid_ask_spread_pct', 20): reject = f'spread too wide ({spread_pct:.1f}%)'
     elif (c.open_interest or 0) < filters.get('min_open_interest', 100): reject = 'open interest too low'
     elif (c.volume or 0) < filters.get('min_volume', 20): reject = 'volume too low'
-    elif c.delta is not None and not (filters.get('min_delta', -0.35) <= c.delta <= filters.get('max_delta', -0.15)): reject = 'delta outside target range'
+    elif c.delta is None: reject = 'delta unavailable'
+    elif not (filters.get('min_delta', -0.35) <= c.delta <= filters.get('max_delta', -0.15)): reject = 'delta outside target range'
     elif not (filters.get('min_dte', 14) <= c.dte <= filters.get('max_dte', 45)): reject = 'DTE outside target range'
     else:
         e_days = days_until(c.earnings_date, today)

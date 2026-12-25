@@ -135,6 +135,10 @@ class AlpacaClient:
 
     def _get_json(self, url: str, params: dict[str, Any] | None = None) -> dict[str, Any]:
         r = self.session.get(url, params=params, timeout=30)
+        if r.status_code==429:
+            import time
+            time.sleep(min(65,max(1,int(r.headers.get('X-RateLimit-Reset',time.time()+60))-int(time.time())+1)))
+            r=self.session.get(url,params=params,timeout=20)
         r.raise_for_status()
         return r.json()
 
@@ -168,10 +172,10 @@ class AlpacaClient:
         start = (date.today() - timedelta(days=days * 2)).isoformat()
         data = self._get_json(
             f'{self.data_base}/stocks/{symbol}/bars',
-            params={'timeframe': '1Day', 'start': start, 'adjustment': 'raw', 'limit': days},
+            params={'timeframe': '1Day', 'start': start, 'adjustment': 'split', 'limit': days, 'sort':'desc'},
         )
         bars = data.get('bars') or []
-        return [float(x.get('c')) for x in bars if x.get('c') is not None]
+        return [float(x.get('c')) for x in reversed(bars) if x.get('c') is not None]
 
     def _fetch_put_snapshots(self, symbol: str, limit: int = 1000, max_pages: int = 3) -> dict[str, Any]:
         if symbol in self._snapshot_cache:
@@ -227,17 +231,19 @@ class AlpacaClient:
             quote = snap.get('latestQuote') or {}
             bid = float(quote.get('bp') or 0)
             ask = float(quote.get('ap') or 0)
+            if ask < bid or not bid or not ask: continue
             trade = snap.get('latestTrade') or {}
             last = float(trade.get('p') or 0)
             mid = (bid + ask) / 2 if bid and ask else last
             daily = snap.get('dailyBar') or {}
             prev_daily = snap.get('prevDailyBar') or {}
-            volume = int(daily.get('v') or prev_daily.get('v') or trade.get('s') or 0)
+            volume = int(daily.get('v') or 0)
             dte = (opt_exp - today).days
             delta, iv = _estimate_put_delta(stock_price, strike, dte, mid)
 
             out.append(OptionCandidate(
                 ticker=symbol,
+                quote_time=quote.get('t'),
                 stock_price=stock_price,
                 expiry=opt_exp,
                 dte=dte,

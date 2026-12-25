@@ -62,7 +62,7 @@ def make_static_html(source: str) -> str:
     )
     html = html.replace(
         'Private cash-secured put dashboard. Read-only. Ranks opportunity quality; cash required is metadata, not a filter.',
-        'Private cash-secured put dashboard. Read-only static snapshot; data refreshes on the scheduled GitHub Actions workflow. Ranks opportunity quality; cash required is metadata, not a filter.',
+        'Read-only snapshot · Alpaca indicative quotes, estimated delta and IV. Earnings may be estimated or missing. Check quotes and liquidity with your broker before trading.',
     )
     # Remove any legacy backend-only scan handler if older HTML is used.
     html = re.sub(
@@ -222,6 +222,11 @@ def main() -> None:
         raise SystemExit('static dashboard still contains backend API fetches')
     (out / 'index.html').write_text(static_html)
     (out / '.nojekyll').write_text('')
+    try:
+        from momentum import build as add_momentum
+        add_momentum(out, latest_payload['date'])
+    except Exception as error:
+        print('Momentum panel skipped:', type(error).__name__)
 
     change = latest_payload.get('change_summary', {})
     change_msg = f"changes={change.get('changed_visible_rows')}" if change.get('available') else 'changes=baseline'
