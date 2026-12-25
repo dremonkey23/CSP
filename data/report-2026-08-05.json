@@ -1,6 +1,6 @@
 {
   "date": "2026-08-05",
-  "source_file": "/home/hermes/.cache/csp-radar-local-refresh/CSP/reports/2026-08-05.json",
+  "source_file": "2026-08-05.json",
   "updated_at_epoch": 1785953827.8271646,
   "updated_at": "2026-08-05 14:17:07 EDT",
   "stats": {
@@ -138,6 +138,7 @@
     "best_overall": [
       {
         "ticker": "IREN",
+        "quote_time": null,
         "stock_price": 39.474999999999994,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -172,6 +173,7 @@
       },
       {
         "ticker": "IREN",
+        "quote_time": null,
         "stock_price": 39.474999999999994,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -206,6 +208,7 @@
       },
       {
         "ticker": "IREN",
+        "quote_time": null,
         "stock_price": 39.474999999999994,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -240,6 +243,7 @@
       },
       {
         "ticker": "HUT",
+        "quote_time": null,
         "stock_price": 91.33500000000001,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -274,6 +278,7 @@
       },
       {
         "ticker": "MU",
+        "quote_time": null,
         "stock_price": 923.8399999999999,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -308,6 +313,7 @@
       },
       {
         "ticker": "HUT",
+        "quote_time": null,
         "stock_price": 91.33500000000001,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -342,6 +348,7 @@
       },
       {
         "ticker": "MSTR",
+        "quote_time": null,
         "stock_price": 95.795,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -376,6 +383,7 @@
       },
       {
         "ticker": "MU",
+        "quote_time": null,
         "stock_price": 923.8399999999999,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -410,6 +418,7 @@
       },
       {
         "ticker": "MU",
+        "quote_time": null,
         "stock_price": 923.8399999999999,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -444,6 +453,7 @@
       },
       {
         "ticker": "ARM",
+        "quote_time": null,
         "stock_price": 276.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -478,6 +488,7 @@
       },
       {
         "ticker": "ARM",
+        "quote_time": null,
         "stock_price": 276.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -512,6 +523,7 @@
       },
       {
         "ticker": "ORCL",
+        "quote_time": null,
         "stock_price": 146.53,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -546,6 +558,7 @@
       },
       {
         "ticker": "HUT",
+        "quote_time": null,
         "stock_price": 91.33500000000001,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -580,6 +593,7 @@
       },
       {
         "ticker": "LRCX",
+        "quote_time": null,
         "stock_price": 314.39,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -614,6 +628,7 @@
       },
       {
         "ticker": "ARM",
+        "quote_time": null,
         "stock_price": 276.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -648,6 +663,7 @@
       },
       {
         "ticker": "ORCL",
+        "quote_time": null,
         "stock_price": 146.53,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -682,6 +698,7 @@
       },
       {
         "ticker": "ORCL",
+        "quote_time": null,
         "stock_price": 146.53,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -716,6 +733,7 @@
       },
       {
         "ticker": "AMD",
+        "quote_time": null,
         "stock_price": 487.11,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -750,6 +768,7 @@
       },
       {
         "ticker": "LRCX",
+        "quote_time": null,
         "stock_price": 314.39,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -784,6 +803,7 @@
       },
       {
         "ticker": "LRCX",
+        "quote_time": null,
         "stock_price": 314.39,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -818,6 +838,7 @@
       },
       {
         "ticker": "MSTR",
+        "quote_time": null,
         "stock_price": 95.795,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -852,6 +873,7 @@
       },
       {
         "ticker": "MSTR",
+        "quote_time": null,
         "stock_price": 95.795,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -886,6 +908,7 @@
       },
       {
         "ticker": "AMD",
+        "quote_time": null,
         "stock_price": 487.11,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -920,6 +943,7 @@
       },
       {
         "ticker": "AMD",
+        "quote_time": null,
         "stock_price": 487.11,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -954,6 +978,7 @@
       },
       {
         "ticker": "HOOD",
+        "quote_time": null,
         "stock_price": 95.35,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -988,6 +1013,7 @@
       },
       {
         "ticker": "PLTR",
+        "quote_time": null,
         "stock_price": 160.445,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1022,6 +1048,7 @@
       },
       {
         "ticker": "COIN",
+        "quote_time": null,
         "stock_price": 151.14499999999998,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1056,6 +1083,7 @@
       },
       {
         "ticker": "SOFI",
+        "quote_time": null,
         "stock_price": 18.465,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1090,6 +1118,7 @@
       },
       {
         "ticker": "PLTR",
+        "quote_time": null,
         "stock_price": 160.445,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1124,6 +1153,7 @@
       },
       {
         "ticker": "SNOW",
+        "quote_time": null,
         "stock_price": 321.065,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1158,6 +1188,7 @@
       },
       {
         "ticker": "AVGO",
+        "quote_time": null,
         "stock_price": 421.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1192,6 +1223,7 @@
       },
       {
         "ticker": "AVGO",
+        "quote_time": null,
         "stock_price": 421.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1226,6 +1258,7 @@
       },
       {
         "ticker": "NOW",
+        "quote_time": null,
         "stock_price": 117.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1260,6 +1293,7 @@
       },
       {
         "ticker": "HOOD",
+        "quote_time": null,
         "stock_price": 95.35,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -1294,6 +1328,7 @@
       },
       {
         "ticker": "AFRM",
+        "quote_time": null,
         "stock_price": 80.955,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1328,6 +1363,7 @@
       },
       {
         "ticker": "AVGO",
+        "quote_time": null,
         "stock_price": 421.375,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -1362,6 +1398,7 @@
       },
       {
         "ticker": "COIN",
+        "quote_time": null,
         "stock_price": 151.14499999999998,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1396,6 +1433,7 @@
       },
       {
         "ticker": "HOOD",
+        "quote_time": null,
         "stock_price": 95.35,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1430,6 +1468,7 @@
       },
       {
         "ticker": "PLTR",
+        "quote_time": null,
         "stock_price": 160.445,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1464,6 +1503,7 @@
       },
       {
         "ticker": "AFRM",
+        "quote_time": null,
         "stock_price": 80.955,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -1498,6 +1538,7 @@
       },
       {
         "ticker": "NOW",
+        "quote_time": null,
         "stock_price": 117.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1532,6 +1573,7 @@
       },
       {
         "ticker": "SOFI",
+        "quote_time": null,
         "stock_price": 18.465,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -1566,6 +1608,7 @@
       },
       {
         "ticker": "SOFI",
+        "quote_time": null,
         "stock_price": 18.465,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1600,6 +1643,7 @@
       },
       {
         "ticker": "AFRM",
+        "quote_time": null,
         "stock_price": 80.955,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -1634,6 +1678,7 @@
       },
       {
         "ticker": "NOW",
+        "quote_time": null,
         "stock_price": 117.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1668,6 +1713,7 @@
       },
       {
         "ticker": "SNOW",
+        "quote_time": null,
         "stock_price": 321.065,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -1702,6 +1748,7 @@
       },
       {
         "ticker": "SNOW",
+        "quote_time": null,
         "stock_price": 321.065,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -1736,6 +1783,7 @@
       },
       {
         "ticker": "TSLA",
+        "quote_time": null,
         "stock_price": 321.905,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1770,6 +1818,7 @@
       },
       {
         "ticker": "COIN",
+        "quote_time": null,
         "stock_price": 151.14499999999998,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -1804,6 +1853,7 @@
       },
       {
         "ticker": "CRM",
+        "quote_time": null,
         "stock_price": 195.61,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1838,6 +1888,7 @@
       },
       {
         "ticker": "RIVN",
+        "quote_time": null,
         "stock_price": 15.535,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1872,6 +1923,7 @@
       },
       {
         "ticker": "SMH",
+        "quote_time": null,
         "stock_price": 575.67,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1906,6 +1958,7 @@
       },
       {
         "ticker": "RIVN",
+        "quote_time": null,
         "stock_price": 15.535,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -1940,6 +1993,7 @@
       },
       {
         "ticker": "TSLA",
+        "quote_time": null,
         "stock_price": 321.905,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -1974,6 +2028,7 @@
       },
       {
         "ticker": "TSLA",
+        "quote_time": null,
         "stock_price": 321.905,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2008,6 +2063,7 @@
       },
       {
         "ticker": "IBIT",
+        "quote_time": null,
         "stock_price": 36.695,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2042,6 +2098,7 @@
       },
       {
         "ticker": "PANW",
+        "quote_time": null,
         "stock_price": 368.035,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2076,6 +2133,7 @@
       },
       {
         "ticker": "TSM",
+        "quote_time": null,
         "stock_price": 417.065,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2110,6 +2168,7 @@
       },
       {
         "ticker": "SMH",
+        "quote_time": null,
         "stock_price": 575.67,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2144,6 +2203,7 @@
       },
       {
         "ticker": "PANW",
+        "quote_time": null,
         "stock_price": 368.035,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2178,6 +2238,7 @@
       },
       {
         "ticker": "CRM",
+        "quote_time": null,
         "stock_price": 195.61,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2212,6 +2273,7 @@
       },
       {
         "ticker": "MDB",
+        "quote_time": null,
         "stock_price": 379.5,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -2246,6 +2308,7 @@
       },
       {
         "ticker": "SMH",
+        "quote_time": null,
         "stock_price": 575.67,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2280,6 +2343,7 @@
       },
       {
         "ticker": "AMZN",
+        "quote_time": null,
         "stock_price": 271.775,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2314,6 +2378,7 @@
       },
       {
         "ticker": "PANW",
+        "quote_time": null,
         "stock_price": 368.035,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2348,6 +2413,7 @@
       },
       {
         "ticker": "MDB",
+        "quote_time": null,
         "stock_price": 379.5,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -2382,6 +2448,7 @@
       },
       {
         "ticker": "IBIT",
+        "quote_time": null,
         "stock_price": 36.695,
         "expiry": "2026-08-31",
         "dte": 26,
@@ -2416,6 +2483,7 @@
       },
       {
         "ticker": "CRM",
+        "quote_time": null,
         "stock_price": 195.61,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2450,6 +2518,7 @@
       },
       {
         "ticker": "MDB",
+        "quote_time": null,
         "stock_price": 379.5,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -2484,6 +2553,7 @@
       },
       {
         "ticker": "GOOGL",
+        "quote_time": null,
         "stock_price": 363.63,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2518,6 +2588,7 @@
       },
       {
         "ticker": "TSM",
+        "quote_time": null,
         "stock_price": 417.065,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2552,6 +2623,7 @@
       },
       {
         "ticker": "ASML",
+        "quote_time": null,
         "stock_price": 1691.555,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2586,6 +2658,7 @@
       },
       {
         "ticker": "ASML",
+        "quote_time": null,
         "stock_price": 1691.555,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2620,6 +2693,7 @@
       },
       {
         "ticker": "ASML",
+        "quote_time": null,
         "stock_price": 1691.555,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2654,6 +2728,7 @@
       },
       {
         "ticker": "TSM",
+        "quote_time": null,
         "stock_price": 417.065,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2688,6 +2763,7 @@
       },
       {
         "ticker": "AMZN",
+        "quote_time": null,
         "stock_price": 271.775,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2722,6 +2798,7 @@
       },
       {
         "ticker": "RIVN",
+        "quote_time": null,
         "stock_price": 15.535,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -2756,6 +2833,7 @@
       },
       {
         "ticker": "AMZN",
+        "quote_time": null,
         "stock_price": 271.775,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2790,6 +2868,7 @@
       },
       {
         "ticker": "GOOGL",
+        "quote_time": null,
         "stock_price": 363.63,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2824,6 +2903,7 @@
       },
       {
         "ticker": "CRWD",
+        "quote_time": null,
         "stock_price": 208.76,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2858,6 +2938,7 @@
       },
       {
         "ticker": "INTU",
+        "quote_time": null,
         "stock_price": 325.27,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2892,6 +2973,7 @@
       },
       {
         "ticker": "INTU",
+        "quote_time": null,
         "stock_price": 325.27,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2926,6 +3008,7 @@
       },
       {
         "ticker": "GOOGL",
+        "quote_time": null,
         "stock_price": 363.63,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2960,6 +3043,7 @@
       },
       {
         "ticker": "META",
+        "quote_time": null,
         "stock_price": 583.925,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -2994,6 +3078,7 @@
       },
       {
         "ticker": "CRWD",
+        "quote_time": null,
         "stock_price": 208.76,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3028,6 +3113,7 @@
       },
       {
         "ticker": "CRWD",
+        "quote_time": null,
         "stock_price": 208.76,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3062,6 +3148,7 @@
       },
       {
         "ticker": "IBIT",
+        "quote_time": null,
         "stock_price": 36.695,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3096,6 +3183,7 @@
       },
       {
         "ticker": "INTU",
+        "quote_time": null,
         "stock_price": 325.27,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3130,6 +3218,7 @@
       },
       {
         "ticker": "META",
+        "quote_time": null,
         "stock_price": 583.925,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3164,6 +3253,7 @@
       },
       {
         "ticker": "META",
+        "quote_time": null,
         "stock_price": 583.925,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3198,6 +3288,7 @@
       },
       {
         "ticker": "MSFT",
+        "quote_time": null,
         "stock_price": 489.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3232,6 +3323,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3266,6 +3358,7 @@
       },
       {
         "ticker": "MSFT",
+        "quote_time": null,
         "stock_price": 489.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3300,6 +3393,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -3334,6 +3428,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -3368,6 +3463,7 @@
       },
       {
         "ticker": "IWM",
+        "quote_time": null,
         "stock_price": 300.955,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3402,6 +3498,7 @@
       },
       {
         "ticker": "AAPL",
+        "quote_time": null,
         "stock_price": 308.54999999999995,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3436,6 +3533,7 @@
       },
       {
         "ticker": "MSFT",
+        "quote_time": null,
         "stock_price": 489.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3470,6 +3568,7 @@
       },
       {
         "ticker": "AAPL",
+        "quote_time": null,
         "stock_price": 308.54999999999995,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3504,6 +3603,7 @@
       },
       {
         "ticker": "ARKK",
+        "quote_time": null,
         "stock_price": 76.595,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -3540,6 +3640,7 @@
     "highest_premium": [
       {
         "ticker": "IREN",
+        "quote_time": null,
         "stock_price": 39.474999999999994,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3574,6 +3675,7 @@
       },
       {
         "ticker": "IREN",
+        "quote_time": null,
         "stock_price": 39.474999999999994,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3608,6 +3710,7 @@
       },
       {
         "ticker": "IREN",
+        "quote_time": null,
         "stock_price": 39.474999999999994,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3642,6 +3745,7 @@
       },
       {
         "ticker": "MU",
+        "quote_time": null,
         "stock_price": 923.8399999999999,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -3676,6 +3780,7 @@
       },
       {
         "ticker": "MU",
+        "quote_time": null,
         "stock_price": 923.8399999999999,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -3710,6 +3815,7 @@
       },
       {
         "ticker": "MU",
+        "quote_time": null,
         "stock_price": 923.8399999999999,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3744,6 +3850,7 @@
       },
       {
         "ticker": "HUT",
+        "quote_time": null,
         "stock_price": 91.33500000000001,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3778,6 +3885,7 @@
       },
       {
         "ticker": "HUT",
+        "quote_time": null,
         "stock_price": 91.33500000000001,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3812,6 +3920,7 @@
       },
       {
         "ticker": "ARM",
+        "quote_time": null,
         "stock_price": 276.5,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3846,6 +3955,7 @@
       },
       {
         "ticker": "LRCX",
+        "quote_time": null,
         "stock_price": 314.39,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3880,6 +3990,7 @@
       },
       {
         "ticker": "ARM",
+        "quote_time": null,
         "stock_price": 276.5,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3914,6 +4025,7 @@
       },
       {
         "ticker": "HUT",
+        "quote_time": null,
         "stock_price": 91.33500000000001,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -3948,6 +4060,7 @@
       },
       {
         "ticker": "LRCX",
+        "quote_time": null,
         "stock_price": 314.39,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -3982,6 +4095,7 @@
       },
       {
         "ticker": "ARM",
+        "quote_time": null,
         "stock_price": 276.5,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -4016,6 +4130,7 @@
       },
       {
         "ticker": "LRCX",
+        "quote_time": null,
         "stock_price": 314.39,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4050,6 +4165,7 @@
       },
       {
         "ticker": "HOOD",
+        "quote_time": null,
         "stock_price": 95.35,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4084,6 +4200,7 @@
       },
       {
         "ticker": "AMD",
+        "quote_time": null,
         "stock_price": 487.11,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -4118,6 +4235,7 @@
       },
       {
         "ticker": "AMD",
+        "quote_time": null,
         "stock_price": 487.11,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4152,6 +4270,7 @@
       },
       {
         "ticker": "MDB",
+        "quote_time": null,
         "stock_price": 379.5,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -4186,6 +4305,7 @@
       },
       {
         "ticker": "AMD",
+        "quote_time": null,
         "stock_price": 487.11,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -4220,6 +4340,7 @@
       },
       {
         "ticker": "HOOD",
+        "quote_time": null,
         "stock_price": 95.35,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4254,6 +4375,7 @@
       },
       {
         "ticker": "AFRM",
+        "quote_time": null,
         "stock_price": 80.955,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4288,6 +4410,7 @@
       },
       {
         "ticker": "AFRM",
+        "quote_time": null,
         "stock_price": 80.955,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -4322,6 +4445,7 @@
       },
       {
         "ticker": "AFRM",
+        "quote_time": null,
         "stock_price": 80.955,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -4356,6 +4480,7 @@
       },
       {
         "ticker": "ORCL",
+        "quote_time": null,
         "stock_price": 146.53,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4390,6 +4515,7 @@
       },
       {
         "ticker": "MDB",
+        "quote_time": null,
         "stock_price": 379.5,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -4424,6 +4550,7 @@
       },
       {
         "ticker": "COIN",
+        "quote_time": null,
         "stock_price": 151.14499999999998,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4458,6 +4585,7 @@
       },
       {
         "ticker": "MDB",
+        "quote_time": null,
         "stock_price": 379.5,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4492,6 +4620,7 @@
       },
       {
         "ticker": "SNOW",
+        "quote_time": null,
         "stock_price": 321.065,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -4526,6 +4655,7 @@
       },
       {
         "ticker": "MSTR",
+        "quote_time": null,
         "stock_price": 95.795,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4560,6 +4690,7 @@
       },
       {
         "ticker": "HOOD",
+        "quote_time": null,
         "stock_price": 95.35,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -4594,6 +4725,7 @@
       },
       {
         "ticker": "ORCL",
+        "quote_time": null,
         "stock_price": 146.53,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4628,6 +4760,7 @@
       },
       {
         "ticker": "PANW",
+        "quote_time": null,
         "stock_price": 368.035,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4662,6 +4795,7 @@
       },
       {
         "ticker": "SNOW",
+        "quote_time": null,
         "stock_price": 321.065,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -4696,6 +4830,7 @@
       },
       {
         "ticker": "INTU",
+        "quote_time": null,
         "stock_price": 325.27,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -4730,6 +4865,7 @@
       },
       {
         "ticker": "SNOW",
+        "quote_time": null,
         "stock_price": 321.065,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4764,6 +4900,7 @@
       },
       {
         "ticker": "MSTR",
+        "quote_time": null,
         "stock_price": 95.795,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4798,6 +4935,7 @@
       },
       {
         "ticker": "ORCL",
+        "quote_time": null,
         "stock_price": 146.53,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4832,6 +4970,7 @@
       },
       {
         "ticker": "MSTR",
+        "quote_time": null,
         "stock_price": 95.795,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -4866,6 +5005,7 @@
       },
       {
         "ticker": "NOW",
+        "quote_time": null,
         "stock_price": 117.375,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4900,6 +5040,7 @@
       },
       {
         "ticker": "PANW",
+        "quote_time": null,
         "stock_price": 368.035,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4934,6 +5075,7 @@
       },
       {
         "ticker": "INTU",
+        "quote_time": null,
         "stock_price": 325.27,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -4968,6 +5110,7 @@
       },
       {
         "ticker": "ASML",
+        "quote_time": null,
         "stock_price": 1691.555,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5002,6 +5145,7 @@
       },
       {
         "ticker": "SMH",
+        "quote_time": null,
         "stock_price": 575.67,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -5036,6 +5180,7 @@
       },
       {
         "ticker": "NOW",
+        "quote_time": null,
         "stock_price": 117.375,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -5070,6 +5215,7 @@
       },
       {
         "ticker": "PLTR",
+        "quote_time": null,
         "stock_price": 160.445,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5104,6 +5250,7 @@
       },
       {
         "ticker": "AVGO",
+        "quote_time": null,
         "stock_price": 421.375,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -5138,6 +5285,7 @@
       },
       {
         "ticker": "NOW",
+        "quote_time": null,
         "stock_price": 117.375,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5172,6 +5320,7 @@
       },
       {
         "ticker": "AVGO",
+        "quote_time": null,
         "stock_price": 421.375,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5206,6 +5355,7 @@
       },
       {
         "ticker": "PANW",
+        "quote_time": null,
         "stock_price": 368.035,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -5240,6 +5390,7 @@
       },
       {
         "ticker": "COIN",
+        "quote_time": null,
         "stock_price": 151.14499999999998,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5274,6 +5425,7 @@
       },
       {
         "ticker": "INTU",
+        "quote_time": null,
         "stock_price": 325.27,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -5308,6 +5460,7 @@
       },
       {
         "ticker": "SMH",
+        "quote_time": null,
         "stock_price": 575.67,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -5342,6 +5495,7 @@
       },
       {
         "ticker": "CRM",
+        "quote_time": null,
         "stock_price": 195.61,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5376,6 +5530,7 @@
       },
       {
         "ticker": "SMH",
+        "quote_time": null,
         "stock_price": 575.67,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5410,6 +5565,7 @@
       },
       {
         "ticker": "COIN",
+        "quote_time": null,
         "stock_price": 151.14499999999998,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -5444,6 +5600,7 @@
       },
       {
         "ticker": "ASML",
+        "quote_time": null,
         "stock_price": 1691.555,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -5478,6 +5635,7 @@
       },
       {
         "ticker": "ASML",
+        "quote_time": null,
         "stock_price": 1691.555,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -5512,6 +5670,7 @@
       },
       {
         "ticker": "AVGO",
+        "quote_time": null,
         "stock_price": 421.375,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5546,6 +5705,7 @@
       },
       {
         "ticker": "CRM",
+        "quote_time": null,
         "stock_price": 195.61,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -5580,6 +5740,7 @@
       },
       {
         "ticker": "CRM",
+        "quote_time": null,
         "stock_price": 195.61,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -5614,6 +5775,7 @@
       },
       {
         "ticker": "CRWD",
+        "quote_time": null,
         "stock_price": 208.76,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -5648,6 +5810,7 @@
       },
       {
         "ticker": "TSM",
+        "quote_time": null,
         "stock_price": 417.065,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5682,6 +5845,7 @@
       },
       {
         "ticker": "CRWD",
+        "quote_time": null,
         "stock_price": 208.76,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5716,6 +5880,7 @@
       },
       {
         "ticker": "PLTR",
+        "quote_time": null,
         "stock_price": 160.445,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5750,6 +5915,7 @@
       },
       {
         "ticker": "SOFI",
+        "quote_time": null,
         "stock_price": 18.465,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5784,6 +5950,7 @@
       },
       {
         "ticker": "TSLA",
+        "quote_time": null,
         "stock_price": 321.905,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5818,6 +5985,7 @@
       },
       {
         "ticker": "TSLA",
+        "quote_time": null,
         "stock_price": 321.905,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -5852,6 +6020,7 @@
       },
       {
         "ticker": "CRWD",
+        "quote_time": null,
         "stock_price": 208.76,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -5886,6 +6055,7 @@
       },
       {
         "ticker": "RIVN",
+        "quote_time": null,
         "stock_price": 15.535,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -5920,6 +6090,7 @@
       },
       {
         "ticker": "RIVN",
+        "quote_time": null,
         "stock_price": 15.535,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -5954,6 +6125,7 @@
       },
       {
         "ticker": "RIVN",
+        "quote_time": null,
         "stock_price": 15.535,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -5988,6 +6160,7 @@
       },
       {
         "ticker": "TSM",
+        "quote_time": null,
         "stock_price": 417.065,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6022,6 +6195,7 @@
       },
       {
         "ticker": "META",
+        "quote_time": null,
         "stock_price": 583.925,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -6056,6 +6230,7 @@
       },
       {
         "ticker": "SOFI",
+        "quote_time": null,
         "stock_price": 18.465,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -6090,6 +6265,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -6124,6 +6300,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6158,6 +6335,7 @@
       },
       {
         "ticker": "TSLA",
+        "quote_time": null,
         "stock_price": 321.905,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6192,6 +6370,7 @@
       },
       {
         "ticker": "SOFI",
+        "quote_time": null,
         "stock_price": 18.465,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -6226,6 +6405,7 @@
       },
       {
         "ticker": "ARKK",
+        "quote_time": null,
         "stock_price": 76.595,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6260,6 +6440,7 @@
       },
       {
         "ticker": "TSM",
+        "quote_time": null,
         "stock_price": 417.065,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -6294,6 +6475,7 @@
       },
       {
         "ticker": "META",
+        "quote_time": null,
         "stock_price": 583.925,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -6328,6 +6510,7 @@
       },
       {
         "ticker": "GOOGL",
+        "quote_time": null,
         "stock_price": 363.63,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -6362,6 +6545,7 @@
       },
       {
         "ticker": "PLTR",
+        "quote_time": null,
         "stock_price": 160.445,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6396,6 +6580,7 @@
       },
       {
         "ticker": "ARKK",
+        "quote_time": null,
         "stock_price": 76.595,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -6430,6 +6615,7 @@
       },
       {
         "ticker": "XBI",
+        "quote_time": null,
         "stock_price": 152.79500000000002,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6464,6 +6650,7 @@
       },
       {
         "ticker": "GOOGL",
+        "quote_time": null,
         "stock_price": 363.63,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6498,6 +6685,7 @@
       },
       {
         "ticker": "META",
+        "quote_time": null,
         "stock_price": 583.925,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6532,6 +6720,7 @@
       },
       {
         "ticker": "XBI",
+        "quote_time": null,
         "stock_price": 152.79500000000002,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6566,6 +6755,7 @@
       },
       {
         "ticker": "GOOGL",
+        "quote_time": null,
         "stock_price": 363.63,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -6600,6 +6790,7 @@
       },
       {
         "ticker": "ARKK",
+        "quote_time": null,
         "stock_price": 76.595,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6634,6 +6825,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -6668,6 +6860,7 @@
       },
       {
         "ticker": "AMZN",
+        "quote_time": null,
         "stock_price": 271.775,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6702,6 +6895,7 @@
       },
       {
         "ticker": "AMZN",
+        "quote_time": null,
         "stock_price": 271.775,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -6736,6 +6930,7 @@
       },
       {
         "ticker": "MSFT",
+        "quote_time": null,
         "stock_price": 489.5,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -6770,6 +6965,7 @@
       },
       {
         "ticker": "XLK",
+        "quote_time": null,
         "stock_price": 187.58499999999998,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -6804,6 +7000,7 @@
       },
       {
         "ticker": "XLK",
+        "quote_time": null,
         "stock_price": 187.58499999999998,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -6838,6 +7035,7 @@
       },
       {
         "ticker": "XLK",
+        "quote_time": null,
         "stock_price": 187.58499999999998,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6872,6 +7070,7 @@
       },
       {
         "ticker": "XBI",
+        "quote_time": null,
         "stock_price": 152.79500000000002,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -6906,6 +7105,7 @@
       },
       {
         "ticker": "AAPL",
+        "quote_time": null,
         "stock_price": 308.54999999999995,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -6942,6 +7142,7 @@
     "best_assignment": [
       {
         "ticker": "IREN",
+        "quote_time": null,
         "stock_price": 39.474999999999994,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -6976,6 +7177,7 @@
       },
       {
         "ticker": "IREN",
+        "quote_time": null,
         "stock_price": 39.474999999999994,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7010,6 +7212,7 @@
       },
       {
         "ticker": "IREN",
+        "quote_time": null,
         "stock_price": 39.474999999999994,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7044,6 +7247,7 @@
       },
       {
         "ticker": "HUT",
+        "quote_time": null,
         "stock_price": 91.33500000000001,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7078,6 +7282,7 @@
       },
       {
         "ticker": "MU",
+        "quote_time": null,
         "stock_price": 923.8399999999999,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -7112,6 +7317,7 @@
       },
       {
         "ticker": "ARM",
+        "quote_time": null,
         "stock_price": 276.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7146,6 +7352,7 @@
       },
       {
         "ticker": "MU",
+        "quote_time": null,
         "stock_price": 923.8399999999999,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -7180,6 +7387,7 @@
       },
       {
         "ticker": "MU",
+        "quote_time": null,
         "stock_price": 923.8399999999999,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -7214,6 +7422,7 @@
       },
       {
         "ticker": "ARM",
+        "quote_time": null,
         "stock_price": 276.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7248,6 +7457,7 @@
       },
       {
         "ticker": "MDB",
+        "quote_time": null,
         "stock_price": 379.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7282,6 +7492,7 @@
       },
       {
         "ticker": "ARM",
+        "quote_time": null,
         "stock_price": 276.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7316,6 +7527,7 @@
       },
       {
         "ticker": "LRCX",
+        "quote_time": null,
         "stock_price": 314.39,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7350,6 +7562,7 @@
       },
       {
         "ticker": "MSTR",
+        "quote_time": null,
         "stock_price": 95.795,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7384,6 +7597,7 @@
       },
       {
         "ticker": "AFRM",
+        "quote_time": null,
         "stock_price": 80.955,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7418,6 +7632,7 @@
       },
       {
         "ticker": "MDB",
+        "quote_time": null,
         "stock_price": 379.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7452,6 +7667,7 @@
       },
       {
         "ticker": "ORCL",
+        "quote_time": null,
         "stock_price": 146.53,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7486,6 +7702,7 @@
       },
       {
         "ticker": "MDB",
+        "quote_time": null,
         "stock_price": 379.5,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -7520,6 +7737,7 @@
       },
       {
         "ticker": "SNOW",
+        "quote_time": null,
         "stock_price": 321.065,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7554,6 +7772,7 @@
       },
       {
         "ticker": "SNOW",
+        "quote_time": null,
         "stock_price": 321.065,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -7588,6 +7807,7 @@
       },
       {
         "ticker": "HUT",
+        "quote_time": null,
         "stock_price": 91.33500000000001,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7622,6 +7842,7 @@
       },
       {
         "ticker": "LRCX",
+        "quote_time": null,
         "stock_price": 314.39,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7656,6 +7877,7 @@
       },
       {
         "ticker": "COIN",
+        "quote_time": null,
         "stock_price": 151.14499999999998,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7690,6 +7912,7 @@
       },
       {
         "ticker": "AMD",
+        "quote_time": null,
         "stock_price": 487.11,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7724,6 +7947,7 @@
       },
       {
         "ticker": "SNOW",
+        "quote_time": null,
         "stock_price": 321.065,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -7758,6 +7982,7 @@
       },
       {
         "ticker": "AFRM",
+        "quote_time": null,
         "stock_price": 80.955,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7792,6 +8017,7 @@
       },
       {
         "ticker": "PANW",
+        "quote_time": null,
         "stock_price": 368.035,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7826,6 +8052,7 @@
       },
       {
         "ticker": "CRWD",
+        "quote_time": null,
         "stock_price": 208.76,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7860,6 +8087,7 @@
       },
       {
         "ticker": "AMD",
+        "quote_time": null,
         "stock_price": 487.11,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -7894,6 +8122,7 @@
       },
       {
         "ticker": "LRCX",
+        "quote_time": null,
         "stock_price": 314.39,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -7928,6 +8157,7 @@
       },
       {
         "ticker": "ORCL",
+        "quote_time": null,
         "stock_price": 146.53,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7962,6 +8192,7 @@
       },
       {
         "ticker": "AMD",
+        "quote_time": null,
         "stock_price": 487.11,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -7996,6 +8227,7 @@
       },
       {
         "ticker": "CRWD",
+        "quote_time": null,
         "stock_price": 208.76,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8030,6 +8262,7 @@
       },
       {
         "ticker": "SMH",
+        "quote_time": null,
         "stock_price": 575.67,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8064,6 +8297,7 @@
       },
       {
         "ticker": "MSTR",
+        "quote_time": null,
         "stock_price": 95.795,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8098,6 +8332,7 @@
       },
       {
         "ticker": "COIN",
+        "quote_time": null,
         "stock_price": 151.14499999999998,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8132,6 +8367,7 @@
       },
       {
         "ticker": "NOW",
+        "quote_time": null,
         "stock_price": 117.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8166,6 +8402,7 @@
       },
       {
         "ticker": "COIN",
+        "quote_time": null,
         "stock_price": 151.14499999999998,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -8200,6 +8437,7 @@
       },
       {
         "ticker": "CRWD",
+        "quote_time": null,
         "stock_price": 208.76,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8234,6 +8472,7 @@
       },
       {
         "ticker": "HOOD",
+        "quote_time": null,
         "stock_price": 95.35,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8268,6 +8507,7 @@
       },
       {
         "ticker": "SMH",
+        "quote_time": null,
         "stock_price": 575.67,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8302,6 +8542,7 @@
       },
       {
         "ticker": "PANW",
+        "quote_time": null,
         "stock_price": 368.035,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8336,6 +8577,7 @@
       },
       {
         "ticker": "MSTR",
+        "quote_time": null,
         "stock_price": 95.795,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -8370,6 +8612,7 @@
       },
       {
         "ticker": "AFRM",
+        "quote_time": null,
         "stock_price": 80.955,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8404,6 +8647,7 @@
       },
       {
         "ticker": "NOW",
+        "quote_time": null,
         "stock_price": 117.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8438,6 +8682,7 @@
       },
       {
         "ticker": "HOOD",
+        "quote_time": null,
         "stock_price": 95.35,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -8472,6 +8717,7 @@
       },
       {
         "ticker": "HUT",
+        "quote_time": null,
         "stock_price": 91.33500000000001,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8506,6 +8752,7 @@
       },
       {
         "ticker": "ASML",
+        "quote_time": null,
         "stock_price": 1691.555,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8540,6 +8787,7 @@
       },
       {
         "ticker": "INTU",
+        "quote_time": null,
         "stock_price": 325.27,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8574,6 +8822,7 @@
       },
       {
         "ticker": "HOOD",
+        "quote_time": null,
         "stock_price": 95.35,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -8608,6 +8857,7 @@
       },
       {
         "ticker": "AVGO",
+        "quote_time": null,
         "stock_price": 421.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8642,6 +8892,7 @@
       },
       {
         "ticker": "SMH",
+        "quote_time": null,
         "stock_price": 575.67,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8676,6 +8927,7 @@
       },
       {
         "ticker": "ORCL",
+        "quote_time": null,
         "stock_price": 146.53,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8710,6 +8962,7 @@
       },
       {
         "ticker": "CRM",
+        "quote_time": null,
         "stock_price": 195.61,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8744,6 +8997,7 @@
       },
       {
         "ticker": "ASML",
+        "quote_time": null,
         "stock_price": 1691.555,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8778,6 +9032,7 @@
       },
       {
         "ticker": "NOW",
+        "quote_time": null,
         "stock_price": 117.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8812,6 +9067,7 @@
       },
       {
         "ticker": "AVGO",
+        "quote_time": null,
         "stock_price": 421.375,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -8846,6 +9102,7 @@
       },
       {
         "ticker": "PLTR",
+        "quote_time": null,
         "stock_price": 160.445,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8880,6 +9137,7 @@
       },
       {
         "ticker": "PANW",
+        "quote_time": null,
         "stock_price": 368.035,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8914,6 +9172,7 @@
       },
       {
         "ticker": "ASML",
+        "quote_time": null,
         "stock_price": 1691.555,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8948,6 +9207,7 @@
       },
       {
         "ticker": "SOFI",
+        "quote_time": null,
         "stock_price": 18.465,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -8982,6 +9242,7 @@
       },
       {
         "ticker": "AVGO",
+        "quote_time": null,
         "stock_price": 421.375,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9016,6 +9277,7 @@
       },
       {
         "ticker": "SOFI",
+        "quote_time": null,
         "stock_price": 18.465,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -9050,6 +9312,7 @@
       },
       {
         "ticker": "INTU",
+        "quote_time": null,
         "stock_price": 325.27,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9084,6 +9347,7 @@
       },
       {
         "ticker": "CRM",
+        "quote_time": null,
         "stock_price": 195.61,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9118,6 +9382,7 @@
       },
       {
         "ticker": "RIVN",
+        "quote_time": null,
         "stock_price": 15.535,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9152,6 +9417,7 @@
       },
       {
         "ticker": "TSM",
+        "quote_time": null,
         "stock_price": 417.065,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9186,6 +9452,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9220,6 +9487,7 @@
       },
       {
         "ticker": "PLTR",
+        "quote_time": null,
         "stock_price": 160.445,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9254,6 +9522,7 @@
       },
       {
         "ticker": "TSLA",
+        "quote_time": null,
         "stock_price": 321.905,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9288,6 +9557,7 @@
       },
       {
         "ticker": "PLTR",
+        "quote_time": null,
         "stock_price": 160.445,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -9322,6 +9592,7 @@
       },
       {
         "ticker": "SOFI",
+        "quote_time": null,
         "stock_price": 18.465,
         "expiry": "2026-09-04",
         "dte": 30,
@@ -9356,6 +9627,7 @@
       },
       {
         "ticker": "ARKK",
+        "quote_time": null,
         "stock_price": 76.595,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9390,6 +9662,7 @@
       },
       {
         "ticker": "INTU",
+        "quote_time": null,
         "stock_price": 325.27,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9424,6 +9697,7 @@
       },
       {
         "ticker": "CRM",
+        "quote_time": null,
         "stock_price": 195.61,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9458,6 +9732,7 @@
       },
       {
         "ticker": "IBIT",
+        "quote_time": null,
         "stock_price": 36.695,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9492,6 +9767,7 @@
       },
       {
         "ticker": "TSM",
+        "quote_time": null,
         "stock_price": 417.065,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9526,6 +9802,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9560,6 +9837,7 @@
       },
       {
         "ticker": "IBIT",
+        "quote_time": null,
         "stock_price": 36.695,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -9594,6 +9872,7 @@
       },
       {
         "ticker": "TSLA",
+        "quote_time": null,
         "stock_price": 321.905,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9628,6 +9907,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -9662,6 +9942,7 @@
       },
       {
         "ticker": "TSLA",
+        "quote_time": null,
         "stock_price": 321.905,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -9696,6 +9977,7 @@
       },
       {
         "ticker": "RIVN",
+        "quote_time": null,
         "stock_price": 15.535,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -9730,6 +10012,7 @@
       },
       {
         "ticker": "TSM",
+        "quote_time": null,
         "stock_price": 417.065,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -9764,6 +10047,7 @@
       },
       {
         "ticker": "GOOGL",
+        "quote_time": null,
         "stock_price": 363.63,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9798,6 +10082,7 @@
       },
       {
         "ticker": "META",
+        "quote_time": null,
         "stock_price": 583.925,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9832,6 +10117,7 @@
       },
       {
         "ticker": "IBIT",
+        "quote_time": null,
         "stock_price": 36.695,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9866,6 +10152,7 @@
       },
       {
         "ticker": "META",
+        "quote_time": null,
         "stock_price": 583.925,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9900,6 +10187,7 @@
       },
       {
         "ticker": "RIVN",
+        "quote_time": null,
         "stock_price": 15.535,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9934,6 +10222,7 @@
       },
       {
         "ticker": "GOOGL",
+        "quote_time": null,
         "stock_price": 363.63,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -9968,6 +10257,7 @@
       },
       {
         "ticker": "MSFT",
+        "quote_time": null,
         "stock_price": 489.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10002,6 +10292,7 @@
       },
       {
         "ticker": "AMZN",
+        "quote_time": null,
         "stock_price": 271.775,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10036,6 +10327,7 @@
       },
       {
         "ticker": "META",
+        "quote_time": null,
         "stock_price": 583.925,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10070,6 +10362,7 @@
       },
       {
         "ticker": "MSFT",
+        "quote_time": null,
         "stock_price": 489.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10104,6 +10397,7 @@
       },
       {
         "ticker": "GOOGL",
+        "quote_time": null,
         "stock_price": 363.63,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10138,6 +10432,7 @@
       },
       {
         "ticker": "XLK",
+        "quote_time": null,
         "stock_price": 187.58499999999998,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10172,6 +10467,7 @@
       },
       {
         "ticker": "ARKK",
+        "quote_time": null,
         "stock_price": 76.595,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10206,6 +10502,7 @@
       },
       {
         "ticker": "XLK",
+        "quote_time": null,
         "stock_price": 187.58499999999998,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10240,6 +10537,7 @@
       },
       {
         "ticker": "AMZN",
+        "quote_time": null,
         "stock_price": 271.775,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10274,6 +10572,7 @@
       },
       {
         "ticker": "AMZN",
+        "quote_time": null,
         "stock_price": 271.775,
         "expiry": "2026-09-11",
         "dte": 37,
@@ -10308,6 +10607,7 @@
       },
       {
         "ticker": "MSFT",
+        "quote_time": null,
         "stock_price": 489.5,
         "expiry": "2026-09-18",
         "dte": 44,
@@ -10344,6 +10644,7 @@
     "rejects": [
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10378,6 +10679,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10412,6 +10714,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10446,6 +10749,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10480,6 +10784,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10514,6 +10819,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10548,6 +10854,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10582,6 +10889,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10616,6 +10924,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10650,6 +10959,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10684,6 +10994,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10718,6 +11029,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10752,6 +11064,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10786,6 +11099,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10820,6 +11134,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-19",
         "dte": 14,
@@ -10854,6 +11169,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -10888,6 +11204,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -10922,6 +11239,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -10956,6 +11274,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -10990,6 +11309,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11024,6 +11344,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11058,6 +11379,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11092,6 +11414,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11126,6 +11449,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11160,6 +11484,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11194,6 +11519,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11228,6 +11554,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11262,6 +11589,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11296,6 +11624,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11330,6 +11659,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11364,6 +11694,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11398,6 +11729,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11432,6 +11764,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11466,6 +11799,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11500,6 +11834,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11534,6 +11869,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11568,6 +11904,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11602,6 +11939,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11636,6 +11974,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11670,6 +12009,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11704,6 +12044,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11738,6 +12079,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11772,6 +12114,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11806,6 +12149,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11840,6 +12184,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11874,6 +12219,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11908,6 +12254,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11942,6 +12289,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -11976,6 +12324,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12010,6 +12359,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12044,6 +12394,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12078,6 +12429,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12112,6 +12464,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12146,6 +12499,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12180,6 +12534,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12214,6 +12569,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12248,6 +12604,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12282,6 +12639,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12316,6 +12674,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12350,6 +12709,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12384,6 +12744,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12418,6 +12779,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12452,6 +12814,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12486,6 +12849,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12520,6 +12884,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12554,6 +12919,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12588,6 +12954,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12622,6 +12989,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12656,6 +13024,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12690,6 +13059,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12724,6 +13094,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12758,6 +13129,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12792,6 +13164,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12826,6 +13199,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12860,6 +13234,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12894,6 +13269,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12928,6 +13304,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12962,6 +13339,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -12996,6 +13374,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13030,6 +13409,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13064,6 +13444,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13098,6 +13479,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13132,6 +13514,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13166,6 +13549,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13200,6 +13584,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13234,6 +13619,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13268,6 +13654,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13302,6 +13689,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13336,6 +13724,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13370,6 +13759,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13404,6 +13794,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13438,6 +13829,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13472,6 +13864,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13506,6 +13899,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13540,6 +13934,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13574,6 +13969,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13608,6 +14004,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-21",
         "dte": 16,
@@ -13642,6 +14039,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -13676,6 +14074,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-28",
         "dte": 23,
@@ -13710,6 +14109,7 @@
       },
       {
         "ticker": "NVDA",
+        "quote_time": null,
         "stock_price": 220.96499999999997,
         "expiry": "2026-08-28",
         "dte": 23,

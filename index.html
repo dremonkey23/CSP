@@ -80,11 +80,11 @@
     @media (max-width: 700px) { main, header { padding-left: 16px; padding-right: 16px; } .grid { grid-template-columns: 1fr; } }
   </style>
 </head>
-<body>
+<body><nav style="padding:12px 4%;background:#101b2c;color:#eee">CSP Radar &nbsp; / &nbsp; <a style="color:#65e2c0" href="momentum.html">Momentum Radar</a> &nbsp; · &nbsp; CSP snapshot 2026-12-25 · verify date before use</nav>
   <header>
     <div>
       <h1>CSP Radar</h1>
-      <div class="sub">Private cash-secured put dashboard. Read-only static snapshot; data refreshes on the scheduled GitHub Actions workflow. Ranks opportunity quality; cash required is metadata, not a filter.</div>
+      <div class="sub">Read-only snapshot · Alpaca indicative quotes, estimated delta and IV. Earnings may be estimated or missing. Check quotes and liquidity with your broker before trading.</div>
     </div>
     <div id="status"></div>
   </header>
@@ -245,7 +245,7 @@
         const tr = document.createElement('tr');
         const scoreClass = r.reject_reason ? 'bad' : (r.total_score >= 75 ? 'good' : (r.total_score >= 60 ? 'warn' : ''));
         tr.innerHTML = `
-          <td><span class="ticker">${r.ticker}</span><br><span class="muted">Stock ${fmtMoney(r.stock_price)}</span></td>
+          <td><span class="ticker">${r.ticker}</span><br><span class="muted">Stock ${fmtMoney(r.stock_price)}</span><br><small class="muted">${r.quote_time ? new Date(r.quote_time).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET':'Quote time unknown'}</small></td>
           <td><span class="pill">${(r.category || 'uncategorized').replace('_', ' ')}</span></td>
           <td><span class="pill">$${r.strike}P</span><br><span class="muted">${r.expiry} · ${r.dte} DTE</span></td>
           <td class="score ${scoreClass}">${Number(r.total_score).toFixed(0)}</td>
