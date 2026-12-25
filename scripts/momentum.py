@@ -17,7 +17,7 @@ def bars(k,now):
    if len(out)>60:return out
   except Exception:continue
  return {}
-def snapshot(now):
+def snapshot(now,forward=False):
  keys=['SPY','QQQ']+funds
  with cf.ThreadPoolExecutor(8) as e:D=dict(zip(keys,e.map(lambda k:bars(k,now),keys)))
  dates=sorted(D['SPY']);d=dates[-1];ref=dates[-220:];q=D['QQQ'];w=D['QLD']
@@ -30,7 +30,17 @@ def snapshot(now):
   seq=[z[t][0] for t in ref[-61:]];turn=st.median(z[t][1]*z[t][2] for t in ref[-20:])/1e6
   rows.append([k,round(z[d][1],2),*[round(100*(seq[-1]/seq[-1-n]-1),2) for n in (5,10,20,60)],round(turn,1),k in inverse])
  if len(rows)<18:raise ValueError('low coverage')
- return dict(date=d,qqq=round(q[d][1],2),ma=round(ma*q[d][1]/q[d][0],2),week=ref[fr],target=target,vol=round(v*100,1),rows=rows,missing=sorted(set(funds)-{row[0] for row in rows}),history={t:w[t] for t in ref})
+ import swing
+ universe=[k for k in funds if k not in inverse]
+ try:
+  if forward and str(now.date())==d:
+   board=swing.record(D,universe,location()/'swing-v3',now)
+  else:
+   path=location()/'swing-v3'/(d+'.json')
+   board=json.loads(path.read_text()) if path.exists() else dict(swing.step(D,universe,dates),preview=True)
+ except (ValueError,KeyError,OSError) as ex:
+  print('Swing paused:',type(ex).__name__);board=None
+ return dict(swing=board,date=d,qqq=round(q[d][1],2),ma=round(ma*q[d][1]/q[d][0],2),week=ref[fr],target=target,vol=round(v*100,1),rows=rows,missing=sorted(set(funds)-{row[0] for row in rows}),history={t:w[t] for t in ref})
 def journal(s,folder,now):
  # Timestamped research decisions. Missed Fridays are never reconstructed as forward calls.
  folder.mkdir(exist_ok=True,parents=True);d=s['date'];hist=s.pop('history');path=folder/(d+'.json');files=sorted(folder.glob('????-??-??.json'));old=json.loads(files[-1].read_text()) if files else None
@@ -50,7 +60,7 @@ def journal(s,folder,now):
  return record
 def location():return Path(os.environ.get('MOMENTUM_JOURNAL',Path.home()/'.local/share/csp-momentum/paper-v2'))
 def refresh(now):
- s=snapshot(now);folder=location();s['journal']=journal(s,folder/'records',now)
+ s=snapshot(now,True);folder=location();s['journal']=journal(s,folder/'records',now)
  temp=folder/('pending-'+str(os.getpid()));temp.write_text(json.dumps(s));temp.replace(folder/'latest.json');return s
 
 def build(out,asof):
