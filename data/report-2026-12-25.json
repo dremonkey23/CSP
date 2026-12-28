@@ -14143,22 +14143,5 @@
         "reject_reason": "strike not OTM"
       }
     ]
-  },
-  "change_summary": {
-    "available": true,
-    "previous_updated_at": "2026-12-25 10:16:56 EST",
-    "changed_visible_rows": 97,
-    "section_changes": {
-      "best_overall": 0,
-      "highest_premium": 0,
-      "best_assignment": 0,
-      "rejects": 97
-    },
-    "accepted_delta": 0,
-    "rejected_delta": 0,
-    "symbols_delta": 0,
-    "new_top_10": [],
-    "dropped_top_10": [],
-    "materially_unchanged": false
   }
 }
