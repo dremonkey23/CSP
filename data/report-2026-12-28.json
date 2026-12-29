@@ -14143,34 +14143,5 @@
         "reject_reason": "strike not OTM"
       }
     ]
-  },
-  "change_summary": {
-    "available": true,
-    "previous_updated_at": "2026-12-28 10:16:33 EST",
-    "changed_visible_rows": 400,
-    "section_changes": {
-      "best_overall": 100,
-      "highest_premium": 100,
-      "best_assignment": 100,
-      "rejects": 100
-    },
-    "accepted_delta": 404,
-    "rejected_delta": -65,
-    "symbols_delta": 0,
-    "new_top_10": [
-      "MSTR 55.0P 2027-01-15",
-      "IREN 12.0P 2027-02-05",
-      "MARA 4.0P 2027-01-29",
-      "CLSK 4.5P 2027-01-15",
-      "CLSK 4.5P 2027-01-29"
-    ],
-    "dropped_top_10": [
-      "MSTR 58.5P 2027-01-15",
-      "IREN 12.0P 2027-01-22",
-      "HUT 51.0P 2027-02-05",
-      "HUT 52.0P 2027-02-05",
-      "MARA 4.5P 2027-01-22"
-    ],
-    "materially_unchanged": false
   }
 }
